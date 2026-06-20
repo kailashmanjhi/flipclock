@@ -1,0 +1,23 @@
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# macOS Finder files
+.DS_Store
+
+# Xcode
+build/
+DerivedData/
+*.xcuserdata
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+xcuserdata/
+
+# Compiled Application Bundles & Release Archives
+FlipClock.app/
+*.zip
+*.dmg
+
+# Temporary logs
+*.log
